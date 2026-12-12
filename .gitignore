@@ -1,0 +1,16 @@
+# never commit VM state, secrets, downloads or proprietary binaries
+ssh/
+tpm/
+vm/
+dl/
+analysis/
+seed-src/
+*.qcow2
+*.img
+*.erofs
+*.AppImage
+id_ed25519*
+known_hosts
+*.log
+status/*.png
+!docs/*.png

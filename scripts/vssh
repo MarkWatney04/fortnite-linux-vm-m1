@@ -1,0 +1,3 @@
+#!/bin/zsh
+B=~/VMs/fn-eac
+exec ssh -q -i $B/ssh/id_ed25519 -o StrictHostKeyChecking=no -o UserKnownHostsFile=$B/ssh/known_hosts -o BatchMode=yes -o ServerAliveInterval=15 -p 2222 gamer@127.0.0.1 "$@"

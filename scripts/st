@@ -1,0 +1,5 @@
+#!/bin/zsh
+# st ID STATE [DETAIL...] — update a dashboard step (STATE: done|run|wait|fail|user|skip)
+F=$HOME/VMs/fn-eac/status/steps
+id=$1; st_new=$2; shift 2; d="$*"
+awk -F'|' -v OFS='|' -v id="$id" -v s="$st_new" -v d="$d" '$1==id{$2=s; $4=d} {print}' "$F" > "$F.tmp" && mv "$F.tmp" "$F"
